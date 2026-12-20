@@ -1730,6 +1730,7 @@ The EU AI Act is the world's first comprehensive AI regulation framework with ex
 - **[Langfuse](https://github.com/langfuse/langfuse)**: LLM observability and monitoring
 - **[LLMFuzzer](https://github.com/mnns/LLMFuzzer)**: AI system fuzzing tool
 - **[Meta LlamaFirewall](https://github.com/meta-llama/PurpleLlama)**: Open-source AI protection (Llama Guard 4, Prompt Guard 2)
+- **[HaloGuard 2.0 by Astroware](https://huggingface.co/collections/astroware/haloguard-20)**: Three 0.8B open-weight guard models (Apache 2.0): English and 17-language output guards that score every token of a reply as it streams, so an app can stop the stream once harm is confirmed, plus an input guard (built at Astroware, where I work)
 - **[Agentegrity](https://github.com/Cogensec/agentegrity)**: Checks agent tool calls against a host-issued task mandate before they run and keeps a hash-chained, optionally signed record of each decision (built at Cogensec, where I work)
 
 #### **Enterprise Platforms**
